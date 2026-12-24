@@ -1,0 +1,107 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Stack Sans Notch", "Space Grotesk", system-ui, sans-serif;
+  --font-sans: "Stack Sans Text", system-ui, sans-serif;
+
+  /* KWASU Tech Festival: THE BOND, Clean Openfield-matched tokens */
+  --color-ink: #0a1f13;
+  --color-ink-80: #1b3124;
+  --color-ink-60: #4c5f53;
+  --color-ink-15: rgba(10, 31, 19, 0.14);
+  --color-ink-10: rgba(10, 31, 19, 0.1);
+  --color-canvas: #f1f3f0;
+  --color-surface: #ffffff;
+
+  /* Brand Emerald & Logo Mint */
+  --color-bond: #0d6e3b;
+  --color-bond-dark: #09542d;
+  --color-bond-10: rgba(13, 110, 59, 0.09);
+  --color-mint: #1fb85d;
+  --color-mint-soft: #e2f5e9;
+
+  /* Restrained secondary accents */
+  --color-gold: #c98f00;
+  --color-gold-soft: #faf1d4;
+  --color-teal: #0f766e;
+  --color-coral: #c44f1d;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  html,
+  body {
+    width: 100%;
+    max-width: 100vw;
+    margin: 0;
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* Smooth continuous ticker */
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 34s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Subtle bottom ticket corner notches matching the Openfield left panel */
+.panel-notch-left,
+.panel-notch-right {
+  position: absolute;
+  bottom: -10px;
+  width: 20px;
+  height: 20px;
+  border-radius: 9999px;
+  background-color: var(--color-canvas);
+  z-index: 2;
+}
+
+.panel-notch-left {
+  left: -10px;
+}
+
+.panel-notch-right {
+  right: -10px;
+}
+
+/* Clean minimal scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-canvas);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(10, 31, 19, 0.22);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-bond);
+}

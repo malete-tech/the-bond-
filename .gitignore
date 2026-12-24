@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build output and tooling caches
+dist/
+coverage/
+.vite/
+*.tsbuildinfo
+
+# Local environment variables (keep the example template)
+.env
+.env.*
+!.env.example
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Editor and operating-system files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
