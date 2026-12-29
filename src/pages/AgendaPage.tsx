@@ -136,18 +136,17 @@ export function AgendaPage({ onOpenModal }: AgendaPageProps) {
           </div>
 
           <div className="lg:col-span-5 space-y-6">
-            <figure>
-              <div className="aspect-[4/3] w-full overflow-hidden rounded-lg border border-ink-10">
-                <img
-                  src="/_MG_9842.jpg"
-                  alt="Students playing chess during Edition 01 games session"
-                  className="w-full h-full object-cover object-top"
-                />
-              </div>
-              <figcaption className="mt-2 text-[12px] text-ink-60">
-                Strategy and logic games at KWASU Tech Festival Edition 01.
-              </figcaption>
-            </figure>
+            <div className="aspect-[4/3] w-full overflow-hidden rounded-lg border border-ink-10">
+              <img
+                src="/photos/_MG_9842-800.jpg"
+                srcSet="/photos/_MG_9842-800.jpg 800w, /photos/_MG_9842-1400.jpg 1400w"
+                sizes="(max-width: 1024px) 100vw, 42vw"
+                alt="Students playing chess during Edition 01 games session"
+                loading="lazy"
+                decoding="async"
+                className="w-full h-full object-cover object-top"
+              />
+            </div>
 
             <div>
               <div className="flex items-baseline justify-between mb-3">

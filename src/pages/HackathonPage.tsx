@@ -159,18 +159,19 @@ export function HackathonPage({ onOpenModal }: HackathonPageProps) {
               ))}
             </ul>
           </div>
-          <figure className="lg:col-span-6">
+          <div className="lg:col-span-6">
             <div className="aspect-[16/10] w-full overflow-hidden rounded-lg border border-ink-10">
               <img
-                src="/_MG_9833.jpg"
+                src="/photos/_MG_9833-800.jpg"
+                srcSet="/photos/_MG_9833-800.jpg 800w, /photos/_MG_9833-1400.jpg 1400w"
+                sizes="(max-width: 1024px) 100vw, 50vw"
                 alt="Students collaborating on a laptop during KWASU Tech Festival Edition 01"
+                loading="lazy"
+                decoding="async"
                 className="w-full h-full object-cover object-top"
               />
             </div>
-            <figcaption className="mt-2 text-[12px] text-ink-60">
-              Multidisciplinary teamwork with developers, designers, researchers, and product thinkers.
-            </figcaption>
-          </figure>
+          </div>
         </div>
       </section>
 

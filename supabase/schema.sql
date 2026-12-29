@@ -24,6 +24,10 @@ create index if not exists idx_registrations_created_at on public.registrations 
 
 alter table public.registrations enable row level security;
 
+revoke all privileges on table public.registrations from anon, authenticated;
+grant insert on table public.registrations to anon, authenticated;
+
+drop policy if exists "Allow public registration insert" on public.registrations;
 create policy "Allow public registration insert"
   on public.registrations
   for insert
@@ -54,11 +58,15 @@ create index if not exists idx_hackathon_created_at on public.hackathon_applicat
 
 alter table public.hackathon_applications enable row level security;
 
+revoke all privileges on table public.hackathon_applications from anon, authenticated;
+grant insert on table public.hackathon_applications to anon, authenticated;
+
+drop policy if exists "Allow public hackathon application insert" on public.hackathon_applications;
 create policy "Allow public hackathon application insert"
   on public.hackathon_applications
   for insert
   to anon, authenticated
-  with check (true);
+  with check (status = 'submitted');
 
 -- 3. Partner, Exhibitor, Speaker, Mentor, Judge & Volunteer Inquiries
 create table if not exists public.partner_inquiries (
@@ -75,6 +83,10 @@ create table if not exists public.partner_inquiries (
 create index if not exists idx_partner_role on public.partner_inquiries (role);
 alter table public.partner_inquiries enable row level security;
 
+revoke all privileges on table public.partner_inquiries from anon, authenticated;
+grant insert on table public.partner_inquiries to anon, authenticated;
+
+drop policy if exists "Allow public partner inquiry insert" on public.partner_inquiries;
 create policy "Allow public partner inquiry insert"
   on public.partner_inquiries
   for insert
@@ -93,6 +105,10 @@ create table if not exists public.date_alerts (
 create index if not exists idx_date_alerts_email on public.date_alerts (email);
 alter table public.date_alerts enable row level security;
 
+revoke all privileges on table public.date_alerts from anon, authenticated;
+grant insert on table public.date_alerts to anon, authenticated;
+
+drop policy if exists "Allow public date alert insert" on public.date_alerts;
 create policy "Allow public date alert insert"
   on public.date_alerts
   for insert
@@ -115,6 +131,10 @@ create table if not exists public.speakers (
 
 alter table public.speakers enable row level security;
 
+revoke all privileges on table public.speakers from anon, authenticated;
+grant select on table public.speakers to anon, authenticated;
+
+drop policy if exists "Public can view published speakers" on public.speakers;
 create policy "Public can view published speakers"
   on public.speakers
   for select
@@ -137,6 +157,10 @@ create table if not exists public.agenda_items (
 
 alter table public.agenda_items enable row level security;
 
+revoke all privileges on table public.agenda_items from anon, authenticated;
+grant select on table public.agenda_items to anon, authenticated;
+
+drop policy if exists "Public can view published agenda items" on public.agenda_items;
 create policy "Public can view published agenda items"
   on public.agenda_items
   for select

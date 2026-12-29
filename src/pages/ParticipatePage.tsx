@@ -53,18 +53,18 @@ export function ParticipatePage({ onOpenModal }: ParticipatePageProps) {
             </div>
           </div>
 
-          <figure className="lg:col-span-6">
+          <div className="lg:col-span-6">
             <div className="aspect-[16/10] w-full overflow-hidden rounded-lg border border-ink-10">
               <img
-                src="/_MG_9898.jpg"
+                src="/photos/_MG_9898-800.jpg"
+                srcSet="/photos/_MG_9898-800.jpg 800w, /photos/_MG_9898-1400.jpg 1400w"
+                sizes="(max-width: 1024px) 100vw, 50vw"
                 alt="Malete Tech Forum organisers at KWASU Tech Festival Edition 01"
+                decoding="async"
                 className="w-full h-full object-cover object-top"
               />
             </div>
-            <figcaption className="mt-2 text-[12px] text-ink-60">
-              Organisers from Malete Tech Forum (MTF), Kwara State University.
-            </figcaption>
-          </figure>
+          </div>
         </div>
       </section>
 

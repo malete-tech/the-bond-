@@ -18,22 +18,29 @@ export const FESTIVAL_META = {
   email: 'info@kwasutechfestival.com.ng',
 };
 
-export const PARTNER_LOGOS: { name: string; src: string; fit?: 'cover' }[] = [
-  { name: 'Farstech Hub', src: '/1000740746%201.png' },
-  { name: 'The Cybrarians', src: '/20260619_171249%201.png' },
-  { name: 'EVCO', src: '/Group%2045.png' },
-  { name: 'EF and Hult Prize', src: '/images%20(1)%20(1).png' },
-  { name: 'The Connected Awards', src: '/images%20(1).png' },
-  { name: 'KWASU Tech Festival', src: '/logo%20with%20text.png', fit: 'cover' },
-  { name: '4Herfrika', src: '/images.png' },
-  { name: 'BR', src: '/IMG-20260428-WA0024%201.png' },
-  { name: 'NBO Graphics and Prints', src: '/IMG-20260605-WA0014%201.png' },
-  { name: 'Netra Internet Hub', src: '/IMG-20260609-WA0003%201.png' },
-  { name: 'Scribenet', src: '/IMG-20260619-WA0027%201.png' },
-  { name: 'CRAFT Innovation Hub', src: '/IMG-20260619-WA0069%201.png' },
-  { name: 'Sonic', src: '/IMG_6271%201.png' },
-  { name: 'Kolekto', src: '/kelekto%20logo%202.png' },
-  { name: 'SivanPay', src: '/SivanPayLogo%201.png' },
+export interface PartnerLogo {
+  name: string;
+  src: string;
+  width: number;
+  height: number;
+}
+
+export const PARTNER_LOGOS: PartnerLogo[] = [
+  { name: 'Farstech Hub', src: '/partners/farstech-hub.png', width: 560, height: 367 },
+  { name: 'The Cybrarians', src: '/partners/the-cybrarians.png', width: 560, height: 261 },
+  { name: 'EVCO', src: '/partners/evco.png', width: 560, height: 210 },
+  { name: 'EF and Hult Prize', src: '/partners/ef-hult-prize.png', width: 540, height: 370 },
+  { name: 'The Connected Awards', src: '/partners/connected-awards.png', width: 200, height: 122 },
+  { name: 'KWASU Tech Festival', src: '/partners/kwasu-tech-festival.png', width: 345, height: 66 },
+  { name: '4Herfrika', src: '/partners/4herfrika.png', width: 560, height: 159 },
+  { name: 'BR', src: '/partners/br.png', width: 560, height: 555 },
+  { name: 'NBO Graphics and Prints', src: '/partners/nbo-graphics.png', width: 560, height: 182 },
+  { name: 'Netra Internet Hub', src: '/partners/netra-internet-hub.png', width: 560, height: 210 },
+  { name: 'Scribenet', src: '/partners/scribenet.png', width: 560, height: 100 },
+  { name: 'CRAFT Innovation Hub', src: '/partners/craft-innovation-hub.png', width: 537, height: 560 },
+  { name: 'Sonic', src: '/partners/sonic.png', width: 560, height: 186 },
+  { name: 'Kolekto', src: '/partners/kolekto.png', width: 560, height: 163 },
+  { name: 'SivanPay', src: '/partners/sivanpay.png', width: 560, height: 442 },
 ];
 
 export const TICKER_ITEMS = [
@@ -409,49 +416,49 @@ export const ECOSYSTEM_PARTNERS = [
 
 export const FIRST_EDITION_GALLERY: GalleryPhoto[] = [
   {
-    src: '/_MG_9918.jpg',
+    src: '/photos/_MG_9918-1400.jpg',
     alt: 'KWASU Tech Festival Edition 01 full group photograph outside the venue',
     caption: 'The community behind Edition 01: students, organisers, alumni, and partners.',
     tag: 'Community',
   },
   {
-    src: '/_MG_9833.jpg',
+    src: '/photos/_MG_9833-1400.jpg',
     alt: 'Three students collaborating around a laptop and phone during the festival',
     caption: 'Hands-on collaboration and problem-solving in real time.',
     tag: 'Builders',
   },
   {
-    src: '/_MG_9846.jpg',
+    src: '/photos/_MG_9846-1400.jpg',
     alt: 'Students smiling and reviewing a laptop screen together at the festival desk',
     caption: 'Registration, mentorship, and shared energy across departments.',
     tag: 'People',
   },
   {
-    src: '/_MG_9842.jpg',
+    src: '/photos/_MG_9842-1400.jpg',
     alt: 'Two attendees focused on a chess match during the festival games session',
     caption: 'Strategy and community play, with logic games at KWASU Tech Festival.',
     tag: 'Games',
   },
   {
-    src: '/_MG_9898.jpg',
+    src: '/photos/_MG_9898-1400.jpg',
     alt: 'KWASU Tech Festival organisers standing in front of the Malete Tech Forum backdrop',
     caption: 'The organizing team from Malete Tech Forum powering the ecosystem.',
     tag: 'Organisers',
   },
   {
-    src: '/_MG_9814.jpg',
+    src: '/photos/_MG_9814-1400.jpg',
     alt: 'Festival volunteers and team members wearing green lanyards and badges',
     caption: 'Volunteers and community stewards making every moment count.',
     tag: 'Volunteers',
   },
   {
-    src: '/_MG_9820.jpg',
+    src: '/photos/_MG_9820-1400.jpg',
     alt: 'Attendee capturing memories in front of the KWASU Tech Festival welcome banner',
     caption: 'Documenting the journey and building institutional memory.',
     tag: 'Moments',
   },
   {
-    src: '/_MG_9890.jpg',
+    src: '/photos/_MG_9890-1400.jpg',
     alt: 'Volunteers preparing refreshments together during the festival',
     caption: 'Hospitality, teamwork, and care behind the scenes.',
     tag: 'Teamwork',

@@ -19,18 +19,16 @@ export function ExhibitionPage({ onOpenModal }: ExhibitionPageProps) {
               interactive project demonstrations, the MTF magazine launch, impact report release,
               and Board of Trustees inauguration.
             </p>
-            <figure className="mt-7">
-              <div className="aspect-[4/3] w-full overflow-hidden rounded-lg border border-ink-10">
-                <img
-                  src="/_MG_9814.jpg"
-                  alt="Volunteers and team members at KWASU Tech Festival Edition 01"
-                  className="w-full h-full object-cover object-top"
-                />
-              </div>
-              <figcaption className="mt-2 text-[12px] text-ink-60">
-                Team and volunteers stewarding Edition 01.
-              </figcaption>
-            </figure>
+            <div className="mt-7 aspect-[4/3] w-full overflow-hidden rounded-lg border border-ink-10">
+              <img
+                src="/photos/_MG_9814-800.jpg"
+                srcSet="/photos/_MG_9814-800.jpg 800w, /photos/_MG_9814-1400.jpg 1400w"
+                sizes="(max-width: 1024px) 100vw, 42vw"
+                alt="Volunteers and team members at KWASU Tech Festival Edition 01"
+                decoding="async"
+                className="w-full h-full object-cover object-top"
+              />
+            </div>
           </div>
 
           <div className="lg:col-span-7 border-y border-ink-10 py-10 sm:py-14 flex flex-col items-start justify-center">
